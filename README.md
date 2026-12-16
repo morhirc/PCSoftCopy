@@ -9,7 +9,7 @@
 
 PCSoftCopyは、Windowsにインストールされているソフトの構成を保存し、別のPCやWindows再セットアップ後のPCに再現するための無料ツールです。
 
-ソフトごとに配布元を探し直す手間を減らし、元のバージョンのインストーラーを自動検索・取得して、一括インストールできます。
+ソフトごとに配布元を探し直す手間を減らし、元のバージョンのインストーラーを自動検索し、取得できたソフトを一括インストールできます。
 
 ## 主な機能
 
@@ -39,8 +39,9 @@ PCSoftCopyは、Windowsにインストールされているソフトの構成を
 
 ## ダウンロード
 
-GitHubのReleasesから `PCSoftCopy.exe` をダウンロードしてください。
-インストールは不要です。EXEを直接起動できます。
+GitHubの[Releases](https://github.com/morhirc/PCSoftCopy/releases)から `PCSoftCopy.zip` をダウンロードしてください。
+ZIPを展開し、`PCSoftCopy.exe` を起動してください。
+インストールは不要です。配布ZIPには利用者向けの説明書を同梱しています。
 
 ## 使い方
 
@@ -56,7 +57,7 @@ GitHubのReleasesから `PCSoftCopy.exe` をダウンロードしてください
 - Windows 11（64bit）
 - インターネット接続（インストーラーの取得時）
 - Windows PowerShell 5.1（Windows標準）
-- Windows Package Manager（winget。対応するソフトの取得に使用）
+- Windows Package Manager（winget。対応するソフトの取得に使用。未導入の場合はMicrosoft Storeの「アプリ インストーラー」から入手できます）
 
 ## 注意事項
 
@@ -66,8 +67,21 @@ GitHubのReleasesから `PCSoftCopy.exe` をダウンロードしてください
 - ソフトによっては、インストール時の操作、管理者権限、ライセンス認証、再起動が必要です。
 - 本ツールのEXEには電子署名がありません。
 
-## 開発者
+## 取り扱い種別
 
-morhirc
+フリーソフト
 
-[公式サイト](https://morhirc.github.io/)
+## アンインストール
+
+PCSoftCopyを終了し、`PCSoftCopy.exe` を削除してください。
+保存したソフト構成やダウンロード済みインストーラーなどは、不要な場合のみ削除してください。
+
+PCSoftCopyでインストールしたソフトは、本ツールを削除してもアンインストールされません。
+
+## 作者・連絡先
+
+作者：morhirc
+
+ホームページ：[morhirc](https://morhirc.github.io/)
+
+お問い合わせはホームページの連絡窓口をご利用ください。
